@@ -63,10 +63,10 @@ void quicksort(int arr[], int low, int high) {
 int main(int argc, char** argv)
 {
     int tailletab = 300000;
-    int* tab, val = 0, low = 0;
+    int *tab, val = 0, low = 0; //Tab est le pointeur
     int i = 0, taille = 0;
 
-    tab = (int*)malloc(tailletab * sizeof(int));
+    tab = (int*)malloc(tailletab * sizeof(int)); //Allocation dynamique, malloc réserve un nombre d'octet donné en paramètre et renvoie le premier octet de ce bloc de mémoire
     while (val != -1 && i <= tailletab) {
         if (val == -1) {
             break;
